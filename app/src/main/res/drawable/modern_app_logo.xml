@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Main Circle Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M120,120m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Outer Ring -->
+    <path
+        android:strokeColor="#60A561"
+        android:strokeWidth="12"
+        android:fillColor="#00000000"
+        android:pathData="M120,120m-114,0a114,114 0,1 1,228 0a114,114 0,1 1,-228 0" />
+
+    <!-- Laptop Base -->
+    <path
+        android:fillColor="#60A561"
+        android:pathData="M80,130 L160,130 C165,130 168,133 170,138 L175,150 C177,155 175,160 170,160 L70,160 C65,160 63,155 65,150 L70,138 C72,133 75,130 80,130 Z" />
+
+    <!-- Laptop Screen -->
+    <path
+        android:fillColor="#60A561"
+        android:pathData="M85,70 L155,70 C160,70 165,75 165,80 L165,125 L75,125 L75,80 C75,75 80,70 85,70 Z" />
+
+    <!-- Phone -->
+    <path
+        android:fillColor="#60A561"
+        android:pathData="M170,85 L190,85 Q195,85 195,90 L195,150 Q195,155 190,155 L170,155 Q165,155 165,150 L165,90 Q165,85 170,85 Z
+                         M175,90 L185,90 L185,145 L175,145 Z" />
+
+    <!-- Search Circle -->
+    <path
+        android:strokeColor="#60A561"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M50,100 A40,40 0 1,1 90,140" />
+
+    <!-- Search Handle -->
+    <path
+        android:strokeColor="#60A561"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:pathData="M80,130 L45,165" />
+
+</vector> 

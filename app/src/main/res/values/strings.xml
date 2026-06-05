@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GetYourGadget</string>
+    
+    <!-- Laptop Activity -->
+    <string name="laptops_title">Laptops</string>
+    <string name="mobiles_title">Mobile Phones</string>
+    <string name="tablets_title">Tablets</string>
+    <string name="price_range_label">Price Range</string>
+    <string name="purpose_label">Purpose</string>
+    <string name="brand_label">Brand</string>
+    <string name="processor_label">Processor</string>
+    <string name="ram_label">RAM</string>
+    <string name="gpu_label">Graphics Card</string>
+    <string name="storage_label">Storage</string>
+    <string name="popular_models">Popular Models</string>
+    <string name="find_best_laptop">Find Best Laptop</string>
+    <string name="find_best_mobile">Find Best Mobile</string>
+    <string name="none_option">None</string>
+    
+    <!-- Purpose Options -->
+    <string name="gaming">Gaming</string>
+    <string name="coding">Coding</string>
+    <string name="creative_work">Creative Work</string>
+    <string name="multitasking">Multitasking</string>
+    <string name="photography">Photography</string>
+    <string name="multimedia">Multimedia</string>
+    <string name="business">Business</string>
+    <string name="default_rating">0</string>
+    
+    <!-- Table Headers -->
+    <string name="brand_header">Brand</string>
+    <string name="model_header">Model</string>
+    <string name="category_header">Category</string>
+    
+    <!-- Dialog -->
+    <string name="best_laptop_title">Best Laptop For You</string>
+    <string name="dialog_ok">OK</string>
+
+    <!-- Desktop Parts Activity -->
+    <string name="desktop_parts_title">Desktop Parts</string>
+    <string name="desktop_parts_list">List of available desktop parts</string>
+</resources>
